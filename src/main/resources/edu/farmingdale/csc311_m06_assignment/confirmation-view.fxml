@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="edu.farmingdale.csc311_m06_assignment.ConfirmationController"
+           stylesheets="@registration.css">
+    <children>
+        <VBox alignment="CENTER" maxWidth="520.0" spacing="18.0" styleClass="card">
+            <padding>
+                <Insets bottom="32.0" left="32.0" right="32.0" top="32.0"/>
+            </padding>
+            <children>
+                <Label styleClass="eyebrow" text="Submission Complete"/>
+                <Label styleClass="title" text="Registration added"/>
+                <Label styleClass="subtitle"
+                       text="All required fields passed validation and the form was submitted successfully." wrapText="true"/>
+                <Button fx:id="backButton" onAction="#handleBackToForm" styleClass="primary-button" text="Back to Form"/>
+            </children>
+        </VBox>
+    </children>
+</StackPane>

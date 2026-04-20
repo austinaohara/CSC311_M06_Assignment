@@ -1,0 +1,108 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color:
+        linear-gradient(from 0% 0% to 100% 100%, #f6efe7 0%, #edf4f5 45%, #dce8f1 100%);
+    -fx-padding: 32;
+}
+
+.card {
+    -fx-background-color: rgba(255, 255, 255, 0.95);
+    -fx-background-radius: 24;
+    -fx-border-color: rgba(61, 89, 128, 0.12);
+    -fx-border-radius: 24;
+    -fx-effect: dropshadow(gaussian, rgba(24, 41, 61, 0.12), 28, 0.18, 0, 12);
+}
+
+.label {
+    -fx-text-fill: #223042;
+}
+
+.eyebrow {
+    -fx-font-size: 13px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #8c5e34;
+    -fx-letter-spacing: 1px;
+}
+
+.title {
+    -fx-font-size: 28px;
+    -fx-font-weight: 700;
+}
+
+.subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #556274;
+}
+
+.text-field,
+.date-picker {
+    -fx-background-color: #f8fafc;
+    -fx-background-radius: 12;
+    -fx-border-color: #cbd5e1;
+    -fx-border-radius: 12;
+    -fx-padding: 10 12;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused,
+.date-picker:focused {
+    -fx-border-color: #3b82f6;
+    -fx-background-color: white;
+}
+
+.date-picker > .text-field {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-background-insets: 0;
+    -fx-border-insets: 0;
+}
+
+.date-picker > .arrow-button {
+    -fx-background-color: transparent;
+    -fx-background-radius: 0 12 12 0;
+    -fx-padding: 0 12 0 12;
+}
+
+.date-picker > .arrow-button > .arrow {
+    -fx-background-color: #244b7d;
+}
+
+.text-field:invalid {
+    -fx-border-color: #dc2626;
+    -fx-background-color: #fff5f5;
+}
+
+.date-picker:invalid,
+.text-field:valid {
+    -fx-border-color: #16a34a;
+    -fx-background-color: #f0fdf4;
+}
+
+.date-picker:valid {
+    -fx-border-color: #16a34a;
+    -fx-background-color: #f0fdf4;
+}
+
+.date-picker:invalid {
+    -fx-border-color: #dc2626;
+    -fx-background-color: #fff5f5;
+}
+
+.status-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #64748b;
+}
+
+.primary-button {
+    -fx-background-color: linear-gradient(from 0% 0% to 100% 100%, #244b7d 0%, #1f7a8c 100%);
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: 700;
+    -fx-background-radius: 999;
+    -fx-padding: 10 24;
+    -fx-cursor: hand;
+}
+
+.primary-button:disabled {
+    -fx-opacity: 0.45;
+}
